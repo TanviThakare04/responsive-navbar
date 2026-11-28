@@ -1,0 +1,23 @@
+.navItem {
+  position: relative;
+  list-style: none;
+}
+
+.navLink {
+  background: none;
+  border: none;
+  color: #333;
+  font-size: 16px;
+  padding: 12px 15px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.navLink:hover {
+  color: #635bff;
+}
+
+.arrow {
+  font-size: 10px;
+  margin-left: 6px;
+}

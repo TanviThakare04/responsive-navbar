@@ -1,0 +1,21 @@
+.section {
+  min-height: 80vh;
+  padding: 100px 20px;
+  text-align: center;
+  scroll-margin-top: 20px;
+}
+
+.section h1 {
+  font-size: 36px;
+  color: #635bff;
+  margin-bottom: 20px;
+}
+
+.section p {
+  font-size: 18px;
+  color: #555;
+}
+
+.home {
+  background-color: #f0f0ff;
+}
